@@ -3,12 +3,12 @@
 import { EnvelopeIcon, FireIcon, KeyIcon, UserIcon } from '@heroicons/react/24/solid'
 import SignUpInput from '@/components/sign-up-input'
 import { handleSubmit } from '@/app/action'
-import { useFormState } from 'react-dom'
+import { useActionState } from 'react'
 import { CheckCircleIcon } from '@heroicons/react/24/outline'
 import FormButton from '@/components/form-button'
 
 export default function HomePage() {
-  const [result, action] = useFormState(handleSubmit, null)
+  const [result, action] = useActionState(handleSubmit, null)
 
   return (
     <div className={'w-full h-screen flex justify-center flex-col p-4 items-center'}>
